@@ -1,0 +1,631 @@
+{
+  "benchmark_date": "2026-12-20",
+  "corpus": "corpus.json",
+  "corpus_sha256": "108c150077872a3f293e49c79d2fdfba950d9a506ea2cb53bdbcd305e76c9f57",
+  "mode": "server",
+  "hardware": {
+    "gpu": "NVIDIA RTX 5060 8 GB",
+    "cpu": "AMD Ryzen 7 5800X",
+    "ram_gib": 32,
+    "os": "Windows"
+  },
+  "backend_build": "1.2.0-dev build 13418 (b06819177)",
+  "note": "Exploratory observations; background GPU memory changed during run. GPU-wide samples, not process attribution. No voice reference or outputs distributed.",
+  "profiles": [
+    {
+      "case": "gpu-2",
+      "gpu0_baseline_mib": 1305,
+      "gpu0_sampled_peak_delta_mib": 580,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.8417318428572407,
+      "median_wall_s": 2.774896400002035,
+      "realtime_factor_speed": 1.1225548983512075,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "2",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 2.741479399999662,
+          "audio_s": 2.92
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.5033332999955746,
+          "audio_s": 2.31
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.539003899997624,
+          "audio_s": 2.72
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 2.6350530000054277,
+          "audio_s": 2.68
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.8228215999988606,
+          "audio_s": 2.56
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.859645800002909,
+          "audio_s": 2.36
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 3.455813600005058,
+          "audio_s": 3.5
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 3.0693468999961624,
+          "audio_s": 2.96
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 3.0327776999984053,
+          "audio_s": 3.26
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 2.6426093999980367,
+          "audio_s": 2.18
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 2.3082878999994136,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 3.6831186000054004,
+          "audio_s": 8.77
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 2.6826412999944296,
+          "audio_s": 3.64
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 2.8083134000044083,
+          "audio_s": 3.56
+        }
+      ]
+    },
+    {
+      "case": "gpu-4",
+      "gpu0_baseline_mib": 1302,
+      "gpu0_sampled_peak_delta_mib": 2577,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.9849515357137926,
+      "median_wall_s": 2.770933399999194,
+      "realtime_factor_speed": 1.0744371621350066,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "4",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 3.0310841999962577,
+          "audio_s": 2.92
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.444816900002479,
+          "audio_s": 2.31
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.815153299998201,
+          "audio_s": 2.75
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 2.57584019999922,
+          "audio_s": 2.73
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.6032864000007976,
+          "audio_s": 2.54
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.6315369000003557,
+          "audio_s": 2.21
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 2.726713500000187,
+          "audio_s": 3.69
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 2.672226099995896,
+          "audio_s": 2.75
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 3.034547700000985,
+          "audio_s": 3.26
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 3.1658833999972558,
+          "audio_s": 2.21
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 2.571377599997504,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 4.610953700001119,
+          "audio_s": 9.01
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 3.273444300000847,
+          "audio_s": 3.64
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 3.632457300001988,
+          "audio_s": 3.64
+        }
+      ]
+    },
+    {
+      "case": "gpu-6",
+      "gpu0_baseline_mib": 3095,
+      "gpu0_sampled_peak_delta_mib": 1171,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 3.3500251571432664,
+      "median_wall_s": 3.1965529500012053,
+      "realtime_factor_speed": 0.9490333848707124,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "6",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 3.6013553999946453,
+          "audio_s": 2.92
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 3.224124300002586,
+          "audio_s": 2.34
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 3.1179222999999183,
+          "audio_s": 2.68
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 3.6387923000002047,
+          "audio_s": 2.8
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 3.60150870000507,
+          "audio_s": 2.56
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 3.029570800004876,
+          "audio_s": 2.36
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 3.7055458999966504,
+          "audio_s": 3.52
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 3.135923299996648,
+          "audio_s": 2.74
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 3.085617699995055,
+          "audio_s": 3.24
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 2.8675213000024087,
+          "audio_s": 2.11
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 2.5665750999978627,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 4.6324728000035975,
+          "audio_s": 8.74
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 3.52444070000638,
+          "audio_s": 3.62
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 3.1689815999998245,
+          "audio_s": 3.64
+        }
+      ]
+    },
+    {
+      "case": "gpu-8",
+      "gpu0_baseline_mib": 3170,
+      "gpu0_sampled_peak_delta_mib": 1419,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.9233962000003624,
+      "median_wall_s": 2.829258750003646,
+      "realtime_factor_speed": 1.1100103366076748,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "8",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 2.8958334999988438,
+          "audio_s": 2.74
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.6904589000041597,
+          "audio_s": 2.4
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.8526037000046927,
+          "audio_s": 2.96
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 2.8059138000025996,
+          "audio_s": 2.8
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.790341799998714,
+          "audio_s": 2.49
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.633248199999798,
+          "audio_s": 2.36
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 2.879820000001928,
+          "audio_s": 3.72
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 3.145390400000906,
+          "audio_s": 3.0
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 2.723360700001649,
+          "audio_s": 3.07
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 2.581973799999105,
+          "audio_s": 2.44
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 2.4394849999953294,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 4.323369799996726,
+          "audio_s": 9.02
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 3.2032770000005257,
+          "audio_s": 3.55
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 2.962470200000098,
+          "audio_s": 3.64
+        }
+      ]
+    },
+    {
+      "case": "gpu-16",
+      "gpu0_baseline_mib": 3140,
+      "gpu0_sampled_peak_delta_mib": 2407,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.6112483857130946,
+      "median_wall_s": 2.5719875499962654,
+      "realtime_factor_speed": 1.2473508360842425,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "16",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 2.7027804000026663,
+          "audio_s": 2.88
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.8537997999956133,
+          "audio_s": 2.39
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.8386259999970207,
+          "audio_s": 2.96
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 2.4960223999951268,
+          "audio_s": 2.8
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.581626499995764,
+          "audio_s": 2.56
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.4713068999990355,
+          "audio_s": 2.36
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 2.7577671999970335,
+          "audio_s": 3.66
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 2.6144627000030596,
+          "audio_s": 3.0
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 2.4347112999967067,
+          "audio_s": 3.28
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 2.151359700001194,
+          "audio_s": 2.44
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 1.9213631999955396,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 3.615697100001853,
+          "audio_s": 8.75
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 2.555605600005947,
+          "audio_s": 3.64
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 2.562348599996767,
+          "audio_s": 3.64
+        }
+      ]
+    },
+    {
+      "case": "hybrid",
+      "gpu0_baseline_mib": 3154,
+      "gpu0_sampled_peak_delta_mib": 3502,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.166689057142711,
+      "median_wall_s": 2.1182479499984765,
+      "realtime_factor_speed": 1.4815231513806324,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "99",
+        "--no-mmproj-offload"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 2.2204273999959696,
+          "audio_s": 2.75
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.0604543999943417,
+          "audio_s": 2.39
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.1436635999998543,
+          "audio_s": 2.6
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 1.9921618000007584,
+          "audio_s": 2.8
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.2308467000038945,
+          "audio_s": 2.56
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.0928322999970987,
+          "audio_s": 2.34
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 2.171920000000682,
+          "audio_s": 3.72
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 1.9577351000043564,
+          "audio_s": 2.81
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 1.995537200004037,
+          "audio_s": 3.24
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 1.8325145999988308,
+          "audio_s": 2.16
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 1.7245637999949395,
+          "audio_s": 1.21
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 3.2557554000013624,
+          "audio_s": 9.08
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 2.392862699998659,
+          "audio_s": 3.64
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 2.262371800003166,
+          "audio_s": 3.64
+        }
+      ]
+    },
+    {
+      "case": "gpu-full",
+      "gpu0_baseline_mib": 3096,
+      "gpu0_sampled_peak_delta_mib": 4609,
+      "success": 14,
+      "attempted": 14,
+      "mean_wall_s": 2.113768157143308,
+      "median_wall_s": 2.0550616500040633,
+      "realtime_factor_speed": 1.518277065268579,
+      "threads": 8,
+      "flags": [
+        "-ngl",
+        "99"
+      ],
+      "rows": [
+        {
+          "id": "prononciation_faiblit",
+          "wall_s": 2.7042738999953144,
+          "audio_s": 2.92
+        },
+        {
+          "id": "prononciation_sas",
+          "wall_s": 2.118697099998826,
+          "audio_s": 2.4
+        },
+        {
+          "id": "prononciation_nom_propre",
+          "wall_s": 2.3148714000053587,
+          "audio_s": 2.62
+        },
+        {
+          "id": "prononciation_soupapes",
+          "wall_s": 2.074890299998515,
+          "audio_s": 2.77
+        },
+        {
+          "id": "prononciation_exterieur",
+          "wall_s": 2.0450937999994494,
+          "audio_s": 2.56
+        },
+        {
+          "id": "prononciation_aigue",
+          "wall_s": 2.0627851000026567,
+          "audio_s": 2.36
+        },
+        {
+          "id": "nombres_heure",
+          "wall_s": 1.973598899996432,
+          "audio_s": 3.6
+        },
+        {
+          "id": "nombres_quantite",
+          "wall_s": 1.8910841999968397,
+          "audio_s": 2.74
+        },
+        {
+          "id": "phonetique_nasales",
+          "wall_s": 1.9955898000043817,
+          "audio_s": 3.28
+        },
+        {
+          "id": "phonetique_huit",
+          "wall_s": 2.0894537000058335,
+          "audio_s": 2.13
+        },
+        {
+          "id": "phrase_courte",
+          "wall_s": 2.030902500002412,
+          "audio_s": 1.24
+        },
+        {
+          "id": "phrase_longue",
+          "wall_s": 2.2812009999979637,
+          "audio_s": 9.03
+        },
+        {
+          "id": "style_formel",
+          "wall_s": 2.04733820000547,
+          "audio_s": 3.64
+        },
+        {
+          "id": "style_ironique",
+          "wall_s": 1.9629742999968585,
+          "audio_s": 3.64
+        }
+      ]
+    }
+  ]
+}

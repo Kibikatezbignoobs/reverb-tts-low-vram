@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="title desc">
+<title id="title">Reverb-TTS server speed versus GPU memory</title>
+<desc id="desc">Seven measured GPU profiles from an earlier French corpus. Two layers use 555 MiB additional sampled memory at 1.14 times real time.</desc>
+<rect width="960" height="470" fill="#fff" rx="8"/>
+<g font-family="Arial,sans-serif" fill="#172536">
+<text x="100" y="34" font-size="24" font-weight="bold">Speed vs. GPU memory increase</text>
+<text x="100" y="58" font-size="14" fill="#526578">RTX 5060 8 GB · persistent server · preliminary original corpus · 14 requests/profile</text>
+<rect x="100" y="90" width="155.648" height="300" fill="#e6f4ea"/>
+<line x1="100.0" x2="100.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="100.0" y="412" text-anchor="middle" font-size="13">0</text>
+<line x1="252.0" x2="252.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="252.0" y="412" text-anchor="middle" font-size="13">1000</text>
+<line x1="404.0" x2="404.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="404.0" y="412" text-anchor="middle" font-size="13">2000</text>
+<line x1="556.0" x2="556.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="556.0" y="412" text-anchor="middle" font-size="13">3000</text>
+<line x1="708.0" x2="708.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="708.0" y="412" text-anchor="middle" font-size="13">4000</text>
+<line x1="860.0" x2="860.0" y1="90" y2="390" stroke="#dce4ec"/>
+<text x="860.0" y="412" text-anchor="middle" font-size="13">5000</text>
+<line x1="100" x2="860" y1="390.0" y2="390.0" stroke="#dce4ec" stroke-dasharray="none"/>
+<text x="86" y="394.0" text-anchor="end" font-size="13">0.8×</text>
+<line x1="100" x2="860" y1="335.4545454545455" y2="335.4545454545455" stroke="#778a9a" stroke-dasharray="5 5"/>
+<text x="86" y="339.4545454545455" text-anchor="end" font-size="13">1.0×</text>
+<line x1="100" x2="860" y1="280.90909090909093" y2="280.90909090909093" stroke="#dce4ec" stroke-dasharray="none"/>
+<text x="86" y="284.90909090909093" text-anchor="end" font-size="13">1.2×</text>
+<line x1="100" x2="860" y1="226.3636363636364" y2="226.3636363636364" stroke="#dce4ec" stroke-dasharray="none"/>
+<text x="86" y="230.3636363636364" text-anchor="end" font-size="13">1.4×</text>
+<line x1="100" x2="860" y1="171.8181818181818" y2="171.8181818181818" stroke="#dce4ec" stroke-dasharray="none"/>
+<text x="86" y="175.8181818181818" text-anchor="end" font-size="13">1.6×</text>
+<line x1="100" x2="860" y1="117.27272727272731" y2="117.27272727272731" stroke="#dce4ec" stroke-dasharray="none"/>
+<text x="86" y="121.27272727272731" text-anchor="end" font-size="13">1.8×</text>
+<line x1="100" x2="100" y1="90" y2="390" stroke="#64748b"/>
+<line x1="100" x2="860" y1="390" y2="390" stroke="#64748b"/>
+<text x="480" y="445" text-anchor="middle" font-size="15">Sampled GPU-wide memory increase (MiB)</text>
+<text transform="translate(27 240) rotate(-90)" text-anchor="middle" font-size="15">Audio seconds / wall second</text>
+<text x="855" y="330" text-anchor="end" font-size="12" fill="#526578">Real-time threshold</text>
+<text x="108" y="108" font-size="12" fill="#226a40">Below 1 GiB</text>
+<circle cx="184.36" cy="297.68040420437103" r="6" fill="#147d4b" stroke="white" stroke-width="2"/>
+<text x="174.36" y="319.68040420437103" text-anchor="end" font-size="13" font-weight="bold" fill="#147d4b">2 layers · 555 MiB</text>
+<circle cx="240.752" cy="285.96798549064357" r="6" fill="#147d4b" stroke="white" stroke-width="2"/>
+<text x="233.752" y="268.96798549064357" text-anchor="end" font-size="13" font-weight="bold" fill="#147d4b">4 layers · 926 MiB</text>
+<circle cx="277.08000000000004" cy="274.4866544794666" r="6" fill="#2563a6" stroke="white" stroke-width="2"/>
+<text x="277.08000000000004" y="252.4866544794666" text-anchor="start" font-size="13" font-weight="bold" fill="#2563a6">6 layers</text>
+<circle cx="314.32" cy="276.0758044212311" r="6" fill="#2563a6" stroke="white" stroke-width="2"/>
+<text x="324.32" y="298.0758044212311" text-anchor="start" font-size="13" font-weight="bold" fill="#2563a6">8 layers</text>
+<circle cx="474.072" cy="246.01587601048317" r="6" fill="#2563a6" stroke="white" stroke-width="2"/>
+<text x="484.072" y="234.01587601048317" text-anchor="start" font-size="13" font-weight="bold" fill="#2563a6">16 layers</text>
+<circle cx="634.888" cy="179.5832668715306" r="6" fill="#2563a6" stroke="white" stroke-width="2"/>
+<text x="644.888" y="167.5832668715306" text-anchor="start" font-size="13" font-weight="bold" fill="#2563a6">Hybrid</text>
+<circle cx="821.848" cy="136.33554049690653" r="6" fill="#2563a6" stroke="white" stroke-width="2"/>
+<text x="811.848" y="123.33554049690653" text-anchor="end" font-size="13" font-weight="bold" fill="#2563a6">Full GPU</text>
+</g></svg>

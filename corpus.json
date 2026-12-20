@@ -1,0 +1,16 @@
+[
+  ["prononciation_faiblit", "Le signal radio faiblit depuis vingt minutes, veuillez patienter."],
+  ["prononciation_sas", "Le sas principal résiste depuis cinquante-six minutes."],
+  ["prononciation_nom_propre", "Aurions-nous oublié quelque chose d'important à Clermont-Ferrand ?"],
+  ["prononciation_soupapes", "Si les soupapes s'emballent encore, je couperai l'alimentation."],
+  ["prononciation_exterieur", "L'extérieur devient invivable, je vous le signale une fois."],
+  ["prononciation_aigue", "Faut-il vraiment que la sonnerie soit aiguë à ce point ?"],
+  ["nombres_heure", "Il est vingt-trois heures cinquante-sept, le quatorze février deux mille vingt-six."],
+  ["nombres_quantite", "L'entrepôt contient huit mille quatre cent douze tonnes de minerai."],
+  ["phonetique_nasales", "En entrant dans l'enceinte, mon ancien compagnon m'a longuement dévisagé."],
+  ["phonetique_huit", "Huit puits luisent aujourd'hui sous la pluie de juillet."],
+  ["phrase_courte", "Bien reçu, merci."],
+  ["phrase_longue", "Si vous me permettez cette remarque, monsieur, il me semble que la prudence commanderait d'attendre encore un peu avant d'engager les travaux, ne serait-ce que par égard pour la sécurité de l'équipe."],
+  ["style_formel", "Ce véhicule reste un moyen de transport polyvalent, idéal pour les longs trajets."],
+  ["style_ironique", "Le rendez-vous de mardi, monsieur. La troisième fois, si mes registres sont exacts."]
+]
