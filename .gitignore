@@ -1,0 +1,40 @@
+# Local models and binaries
+local/
+bin/
+bin-cuda/
+*.gguf
+*.exe
+*.dll
+*.zip
+
+# Private voice data
+private/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# Benchmark outputs and logs
+results/
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
