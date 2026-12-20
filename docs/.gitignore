@@ -1,0 +1,12 @@
+local/
+private/
+results/
+*.wav
+*.gguf
+*.exe
+*.dll
+*.zip
+*.log
+.env
+__pycache__/
+*.py[cod]
